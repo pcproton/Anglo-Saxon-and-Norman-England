@@ -14,9 +14,18 @@
   --soft:#eee5dc;--olive:#62664b;--serif:Georgia,"Times New Roman",serif;
   --sans:Arial,Helvetica,sans-serif;
 }
+html[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#171916;--surface:#20231f;--ink:#ece8df;--muted:#aaa69b;
+  --line:#41443c;--accent:#d18a83;--accent-dark:#e2a39a;
+  --soft:#302d28;--olive:#b2b68c;
+}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 var(--sans)}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 var(--sans);transition:background-color .2s,color .2s}
+.theme-toggle{float:right;display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:3px;background:transparent;color:var(--ink);padding:8px 12px;font:700 11px var(--sans);letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.theme-toggle:hover{background:var(--soft)}
+.theme-toggle .toggle-icon{font-size:15px;line-height:1}
 a{color:var(--accent-dark);text-decoration-thickness:1px;text-underline-offset:3px}
 a:hover{color:var(--accent);text-decoration-thickness:2px}
 a:focus-visible,button:focus-visible{outline:3px solid var(--olive);outline-offset:3px}
@@ -24,7 +33,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--olive);outline-offs
 .masthead-inner,main,.footer-inner{width:min(1080px,calc(100% - 44px));margin-inline:auto}
 .masthead-inner{padding:24px 0 34px}
 .kicker,.section-kicker{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--accent)}
-.site-name{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:42px}
+.site-name{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:42px;min-height:28px;padding-right:140px}
 h1,h2,h3,p{margin-top:0}
 h1,h2,.feature-number,.rank-number{font-family:var(--serif);font-weight:400}
 h1{font-size:clamp(38px,6.8vw,70px);line-height:1.02;letter-spacing:-.045em;max-width:800px;margin:12px 0 18px}
@@ -32,7 +41,7 @@ h1{font-size:clamp(38px,6.8vw,70px);line-height:1.02;letter-spacing:-.045em;max-
 .hero-meta{display:flex;gap:24px;flex-wrap:wrap;margin-top:28px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
 .hero-meta strong{color:var(--ink);font-weight:700}
 main{padding:30px 0 72px}
-.notice{border-left:3px solid var(--accent);padding:12px 16px;background:#eee7dd;color:#514b43;font-size:13px;margin-bottom:34px}
+.notice{border-left:3px solid var(--accent);padding:12px 16px;background:#eee7dd;color:#514b43;font-size:13px;margin-bottom:34px}\nhtml[data-theme="dark"] .notice,html[data-theme="dark"] .method{background:#292c26;color:#d0cabe}
 .notice strong{color:var(--ink)}
 .overview{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line);margin:0 0 48px}
 .metric{padding:16px 18px 18px 0}
@@ -48,7 +57,7 @@ h2{font-size:34px;line-height:1.1;letter-spacing:-.025em;margin:5px 0 0}
 .lead-topic h3{font:24px/1.12 var(--serif);margin:10px 0 12px}
 .feature-number{font-size:44px;line-height:1;color:var(--accent)}
 .priority{display:inline-block;font-size:10px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--accent-dark);border-bottom:1px solid var(--accent);padding-bottom:3px}
-.topic-copy{font-size:13px;color:#4e4b45;margin:0 0 10px}
+.topic-copy{font-size:13px;color:#4e4b45;margin:0 0 10px}\nhtml[data-theme="dark"] .topic-copy,html[data-theme="dark"] .intro{color:#c8c2b7}
 .topic-why{font-size:12px;color:var(--muted);margin:0}
 .topic-list{margin:18px 0 46px;border-top:1px solid var(--line)}
 .topic-row{display:grid;grid-template-columns:54px minmax(0,1fr) minmax(170px,.55fr);gap:18px;padding:18px 0;border-bottom:1px solid var(--line);align-items:start}
@@ -60,7 +69,7 @@ h2{font-size:34px;line-height:1.1;letter-spacing:-.025em;margin:5px 0 0}
 .table-wrap{overflow-x:auto;border-block:1px solid var(--line);background:var(--surface)}
 table{width:100%;border-collapse:collapse;min-width:620px;font-size:13px}
 th,td{text-align:left;padding:14px 16px;vertical-align:top;border-bottom:1px solid var(--line)}
-th{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-dark);background:#eee8df}
+th{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-dark);background:#eee8df}\nhtml[data-theme="dark"] th{background:#30332d}\nhtml[data-theme="dark"] .notice strong{color:var(--ink)}
 tbody tr:last-child td{border-bottom:0}
 td:first-child{font-family:var(--serif);font-size:20px;white-space:nowrap;color:var(--accent-dark)}
 .guidance{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin:44px 0}
@@ -72,7 +81,7 @@ td:first-child{font-family:var(--serif);font-size:20px;white-space:nowrap;color:
 .source-list{display:grid;grid-template-columns:1fr 1fr;gap:12px 32px;padding:0;list-style:none}
 .source-list li{font-size:12px;color:var(--muted);padding-top:10px;border-top:1px solid var(--line)}
 .source-list a{font-size:13px;font-weight:700}
-.method{margin-top:22px;padding:14px 16px;background:#eee7dd;color:#625c52;font-size:12px}
+.method{margin-top:22px;padding:14px 16px;background:#eee7dd;color:#625c52;font-size:12px}\nhtml[data-theme="dark"] .method{color:#d0cabe}\nhtml[data-theme="dark"] .topic-row .topic-why{border-color:var(--line)}
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:11px}
 .footer-inner{padding:18px 0 28px;display:flex;justify-content:space-between;gap:20px}
 @media(max-width:760px){
@@ -117,6 +126,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:11px}
 <header class="masthead">
   <div class="masthead-inner">
     <div class="site-name">GCSE History / Edexcel / Option B1</div>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><span class="toggle-icon" aria-hidden="true">☾</span><span class="toggle-label">Dark mode</span></button>
     <div class="kicker">Revision priorities · c1060–88</div>
     <h1>Anglo-Saxon<br>and Norman England</h1>
     <p class="intro">A past-paper-informed guide to where to focus your revision — with particular attention to the 12- and 16-mark questions.</p>
@@ -228,5 +238,34 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:11px}
   <p class="method"><strong>Method note:</strong> This order is a practical revision-priority judgement, not a statistically reliable forecast. The sample is small; questions can combine several specification points, and the 16-mark section offers a choice. Any topic may return in any year.</p>
 </main>
 <footer><div class="footer-inner"><span>Edexcel GCSE History · Option B1</span><span>Use the specification as the complete checklist.</span></div></footer>
+<script>
+(() => {
+  const root = document.documentElement;
+  const button = document.getElementById('themeToggle');
+  const icon = button.querySelector('.toggle-icon');
+  const label = button.querySelector('.toggle-label');
+  const metaTheme = document.querySelector('meta[name="theme-color"]');
+  let saved = null;
+  try { saved = localStorage.getItem('history-theme'); } catch (_) {}
+  const initial = saved || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+
+  function applyTheme(theme) {
+    const dark = theme === 'dark';
+    root.dataset.theme = theme;
+    button.setAttribute('aria-pressed', String(dark));
+    button.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+    icon.textContent = dark ? '☀' : '☾';
+    label.textContent = dark ? 'Light mode' : 'Dark mode';
+    metaTheme.setAttribute('content', dark ? '#171916' : '#f4f0e8');
+  }
+
+  applyTheme(initial);
+  button.addEventListener('click', () => {
+    const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    applyTheme(next);
+    try { localStorage.setItem('history-theme', next); } catch (_) {}
+  });
+})();
+</script>
 </body>
 </html>
