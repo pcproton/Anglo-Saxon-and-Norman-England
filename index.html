@@ -30,8 +30,8 @@ h2{font-size:29px;margin:4px 0 0}
 .search{width:100%;padding:12px 14px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:2px;margin-bottom:14px}
 .search::placeholder{color:var(--muted)}
 .topic-list{border-top:1px solid var(--line)}
-.topic{display:grid;grid-template-columns:42px minmax(0,1fr) auto;align-items:center;gap:13px;padding:13px 4px;border-bottom:1px solid var(--line)}
-.number{font:25px/1 var(--serif);color:var(--accent)}
+.topic{display:grid;text-decoration:none;color:inherit;grid-template-columns:42px minmax(0,1fr) auto;align-items:center;gap:13px;padding:13px 4px;border-bottom:1px solid var(--line)}
+.topic:hover h3{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}.video-label{font-size:10px;letter-spacing:.04em;color:var(--accent-dark);white-space:nowrap}.number{font:25px/1 var(--serif);color:var(--accent)}
 .topic h3{font:19px/1.2 var(--serif);margin:0}
 .topic small{display:block;color:var(--muted);font-size:11px;margin-top:3px}
 .tag{font-size:10px;letter-spacing:.07em;text-transform:uppercase;color:var(--accent-dark);border:1px solid var(--line);padding:4px 7px;white-space:nowrap}
@@ -39,7 +39,7 @@ h2{font-size:29px;margin:4px 0 0}
 .empty{display:none;padding:24px 4px;color:var(--muted);font-size:14px}
 .note{margin-top:22px;padding:12px 14px;background:var(--soft);color:var(--muted);font-size:12px}
 footer{border-top:1px solid var(--line);padding:15px 0 24px;color:var(--muted);font-size:11px}
-@media(max-width:520px){.topic{grid-template-columns:32px minmax(0,1fr);gap:10px}.number{font-size:22px}.topic h3{font-size:17px}.tag{grid-column:2;justify-self:start;margin-top:-5px}.section-head{align-items:center}}
+@media(max-width:520px){.topic{grid-template-columns:32px minmax(0,1fr) auto;gap:10px}.number{font-size:22px}.topic h3{font-size:17px}.tag{grid-column:2;justify-self:start;margin-top:-5px}.video-label{grid-column:3;grid-row:1 / span 2;align-self:center}.section-head{align-items:center}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 @media print{body{background:white;color:black}.theme-toggle,.search{display:none}.topic{break-inside:avoid}.note{border:1px solid #aaa;background:white}}
 </style>
@@ -50,7 +50,7 @@ footer{border-top:1px solid var(--line);padding:15px 0 24px;color:var(--muted);f
     <div class="topline"><span class="site-name">Edexcel GCSE History · Option B1</span><button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false">☾ Dark mode</button></div>
     <div class="eyebrow">c1060–88 · Quick reference</div>
     <h1>Anglo-Saxon &amp;<br>Norman England</h1>
-    <p class="intro">A simple index to help you find a topic. Use your class notes and the specification to revise it.</p>
+    <p class="intro">Find a topic, then open its matching Mr Cloke History video in a new tab.</p>
   </div>
 </header>
 <main>
@@ -58,47 +58,47 @@ footer{border-top:1px solid var(--line);padding:15px 0 24px;color:var(--muted);f
   <label class="eyebrow" for="topicSearch">Search topics</label>
   <input class="search" id="topicSearch" type="search" placeholder="e.g. castles, resistance, government…" autocomplete="off">
   <div class="topic-list" id="topicList">
-    <article class="topic" data-search="norman government domesday book forest royal income">
+    <a class="topic" data-search="norman government domesday book forest royal income" href="https://www.youtube.com/watch?v=_1zmrh-XESY" target="_blank" rel="noopener noreferrer" aria-label="Open Norman government video on YouTube in a new tab">
       <span class="number">01</span><div><h3>Norman government</h3><small>Domesday Book · royal income · forests</small></div><span class="tag">Top priority</span>
-    </article>
-    <article class="topic" data-search="establishing control castles land loyalty earls">
+    <span class="video-label">▶ Video</span></a>
+    <a class="topic" data-search="establishing control castles land loyalty earls" href="https://www.youtube.com/watch?v=9iqV_dztwpA" target="_blank" rel="noopener noreferrer" aria-label="Open After Hastings — securing William's power video on YouTube in a new tab">
       <span class="number">02</span><div><h3>Establishing control</h3><small>Castles · land · loyalty</small></div><span class="tag">Top priority</span>
-    </article>
-    <article class="topic" data-search="rival claimants throne succession edward harold william edgar">
+    <span class="video-label">▶ Video</span></a>
+    <a class="topic" data-search="rival claimants throne succession edward harold william edgar" href="https://www.youtube.com/watch?v=1UBXtfBB5to" target="_blank" rel="noopener noreferrer" aria-label="Open The succession crisis of 1066 video on YouTube in a new tab">
       <span class="number">03</span><div><h3>The rival claimants for the throne</h3><small>Claims · supporters · succession</small></div><span class="tag">High priority</span>
-    </article>
-    <article class="topic" data-search="norman invasion battle hastings harold william">
+    <span class="video-label">▶ Video</span></a>
+    <a class="topic" data-search="norman invasion battle hastings harold william" href="https://www.youtube.com/watch?v=U8RY3hIOndw" target="_blank" rel="noopener noreferrer" aria-label="Open The Battle of Hastings video on YouTube in a new tab">
       <span class="number">04</span><div><h3>Norman invasion</h3><small>Harold · William · Battle of Hastings</small></div><span class="tag">High priority</span>
-    </article>
-    <article class="topic" data-search="anglo saxon resistance rebellions 1068 1071 harrying north">
+    <span class="video-label">▶ Video</span></a>
+    <a class="topic" data-search="anglo saxon resistance rebellions 1068 1071 harrying north" href="https://www.youtube.com/watch?v=G_PKhIFOt-c" target="_blank" rel="noopener noreferrer" aria-label="Open The rebellions of 1068–71 and Harrying of the North video on YouTube in a new tab">
       <span class="number">05</span><div><h3>Anglo-Saxon resistance, 1068–71</h3><small>Rebellions · causes · failure</small></div><span class="tag">High priority</span>
-    </article>
-    <article class="topic" data-search="william first succession robert revolt normandy">
+    <span class="video-label">▶ Video</span></a>
+    <a class="topic" data-search="william first succession robert revolt normandy" href="https://www.youtube.com/watch?v=CncRTORiGTk" target="_blank" rel="noopener noreferrer" aria-label="Open Norman government and laws (related topic) video on YouTube in a new tab">
       <span class="number">06</span><div><h3>William I and the succession</h3><small>Robert · revolt in Normandy</small></div><span class="tag standard">Also revise</span>
-    </article>
-    <article class="topic" data-search="revolt earls 1075 danish involvement">
+    <span class="video-label">▶ Video</span></a>
+    <a class="topic" data-search="revolt earls 1075 danish involvement" href="https://www.youtube.com/watch?v=ISYl4czhBqg" target="_blank" rel="noopener noreferrer" aria-label="Open The Revolt of the Earls, 1075 video on YouTube in a new tab">
       <span class="number">07</span><div><h3>Revolt of the Earls, 1075</h3><small>Causes · participants · failure</small></div><span class="tag standard">Also revise</span>
-    </article>
-    <article class="topic" data-search="legacy resistance 1087 harrying north landownership">
+    <span class="video-label">▶ Video</span></a>
+    <a class="topic" data-search="legacy resistance 1087 harrying north landownership" href="https://www.youtube.com/watch?v=G_PKhIFOt-c" target="_blank" rel="noopener noreferrer" aria-label="Open The rebellions of 1068–71 and Harrying of the North video on YouTube in a new tab">
       <span class="number">08</span><div><h3>Legacy of resistance to 1087</h3><small>Harrying of the North · impact</small></div><span class="tag standard">Also revise</span>
-    </article>
-    <article class="topic" data-search="edward confessor last years succession crisis">
+    <span class="video-label">▶ Video</span></a>
+    <a class="topic" data-search="edward confessor last years succession crisis" href="https://www.youtube.com/watch?v=1UBXtfBB5to" target="_blank" rel="noopener noreferrer" aria-label="Open The succession crisis of 1066 video on YouTube in a new tab">
       <span class="number">09</span><div><h3>Edward the Confessor and the succession crisis</h3><small>England before 1066 · disputed succession</small></div><span class="tag standard">Also revise</span>
-    </article>
-    <article class="topic" data-search="anglo saxon government economy society witan shires">
+    <span class="video-label">▶ Video</span></a>
+    <a class="topic" data-search="anglo saxon government economy society witan shires" href="https://www.youtube.com/watch?v=_1zmrh-XESY" target="_blank" rel="noopener noreferrer" aria-label="Open Anglo-Saxon government video on YouTube in a new tab">
       <span class="number">10</span><div><h3>Anglo-Saxon government, economy and society</h3><small>Kings · earls · Witan · shires</small></div><span class="tag standard">Also revise</span>
-    </article>
-    <article class="topic" data-search="feudal system church stigand lanfranc normanisation">
+    <span class="video-label">▶ Video</span></a>
+    <a class="topic" data-search="feudal system church stigand lanfranc normanisation" href="https://www.youtube.com/watch?v=SlzSaLrizuw" target="_blank" rel="noopener noreferrer" aria-label="Open Feudal system and the Church video on YouTube in a new tab">
       <span class="number">11</span><div><h3>The feudal system and the Church</h3><small>Feudalism · Stigand · Lanfranc</small></div><span class="tag standard">Also revise</span>
-    </article>
-    <article class="topic" data-search="norman aristocracy bishop odo culture language">
+    <span class="video-label">▶ Video</span></a>
+    <a class="topic" data-search="norman aristocracy bishop odo culture language" href="https://www.youtube.com/watch?v=SlzSaLrizuw" target="_blank" rel="noopener noreferrer" aria-label="Open Norman society — feudal system and Church video on YouTube in a new tab">
       <span class="number">12</span><div><h3>The Norman aristocracy</h3><small>Aristocratic culture · Bishop Odo</small></div><span class="tag standard">Also revise</span>
-    </article>
+    <span class="video-label">▶ Video</span></a>
   </div>
   <p class="empty" id="empty">No matching topics. Try a different search.</p>
   <aside class="note">Priority labels are only a guide based on a small past-paper sample. They are not predictions — revise every topic.</aside>
 </main>
-<footer>Edexcel GCSE History · Anglo-Saxon and Norman England · c1060–88</footer>
+<footer>Edexcel GCSE History · Anglo-Saxon and Norman England · c1060–88 · Videos by <a href="https://www.youtube.com/@mrclokehistory" target="_blank" rel="noopener noreferrer">Mr Cloke History</a></footer>
 <script>
 (() => {
   const root = document.documentElement;
