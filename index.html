@@ -31,7 +31,7 @@ h2{font-size:29px;margin:4px 0 0}
 .search::placeholder{color:var(--muted)}
 .topic-list{border-top:1px solid var(--line)}
 .topic{display:grid;text-decoration:none;color:inherit;grid-template-columns:42px minmax(0,1fr) auto;align-items:center;gap:13px;padding:13px 4px;border-bottom:1px solid var(--line)}
-.topic:hover h3{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}.video-label{font-size:10px;letter-spacing:.04em;color:var(--accent-dark);white-space:nowrap}.number{font:25px/1 var(--serif);color:var(--accent)}
+.topic:hover h3{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}.video-label{display:inline-flex;align-items:center;justify-content:center;min-width:92px;padding:9px 13px;border:1px solid var(--accent);border-radius:3px;background:var(--soft);font-size:13px;font-weight:700;letter-spacing:.02em;color:var(--accent-dark);white-space:nowrap;text-align:center;transition:background .15s ease,color .15s ease}.topic:hover .video-label{background:var(--accent);color:var(--surface)}.number{font:25px/1 var(--serif);color:var(--accent)}
 .topic h3{font:19px/1.2 var(--serif);margin:0}
 .topic small{display:block;color:var(--muted);font-size:11px;margin-top:3px}
 .tag{font-size:10px;letter-spacing:.07em;text-transform:uppercase;color:var(--accent-dark);border:1px solid var(--line);padding:4px 7px;white-space:nowrap}
@@ -39,7 +39,7 @@ h2{font-size:29px;margin:4px 0 0}
 .empty{display:none;padding:24px 4px;color:var(--muted);font-size:14px}
 .note{margin-top:22px;padding:12px 14px;background:var(--soft);color:var(--muted);font-size:12px}
 footer{border-top:1px solid var(--line);padding:15px 0 24px;color:var(--muted);font-size:11px}
-@media(max-width:520px){.topic{grid-template-columns:32px minmax(0,1fr) auto;gap:10px}.number{font-size:22px}.topic h3{font-size:17px}.tag{grid-column:2;justify-self:start;margin-top:-5px}.video-label{grid-column:3;grid-row:1 / span 2;align-self:center}.section-head{align-items:center}}
+@media(max-width:520px){.topic{grid-template-columns:32px minmax(0,1fr) auto;gap:10px}.number{font-size:22px}.topic h3{font-size:17px}.tag{grid-column:2;justify-self:start;margin-top:-5px}.video-label{grid-column:3;grid-row:1 / span 2;align-self:center;justify-self:end;min-width:88px;padding:10px 12px;font-size:12px}.section-head{align-items:center}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 @media print{body{background:white;color:black}.theme-toggle,.search{display:none}.topic{break-inside:avoid}.note{border:1px solid #aaa;background:white}}
 </style>
