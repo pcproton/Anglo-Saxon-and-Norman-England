@@ -3,267 +3,135 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="An evidence-led revision priority guide for Edexcel GCSE History: Anglo-Saxon and Norman England, c1060–88.">
+<meta name="description" content="A quick topic finder for Edexcel GCSE History: Anglo-Saxon and Norman England, c1060–88.">
 <meta name="theme-color" content="#f4f0e8">
-<title>Anglo-Saxon &amp; Norman England — GCSE History</title>
+<title>Anglo-Saxon &amp; Norman England — Topic Finder</title>
 <style>
-:root{
-  color-scheme:light;
-  --paper:#f4f0e8;--surface:#fffdf8;--ink:#24231f;--muted:#706c63;
-  --line:#d9d1c4;--accent:#793d43;--accent-dark:#552a30;
-  --soft:#eee5dc;--olive:#62664b;--serif:Georgia,"Times New Roman",serif;
-  --sans:Arial,Helvetica,sans-serif;
-}
-html[data-theme="dark"]{
-  color-scheme:dark;
-  --paper:#171916;--surface:#20231f;--ink:#ece8df;--muted:#aaa69b;
-  --line:#41443c;--accent:#d18a83;--accent-dark:#e2a39a;
-  --soft:#302d28;--olive:#b2b68c;
-}
+:root{color-scheme:light;--paper:#f4f0e8;--surface:#fffdf8;--ink:#24231f;--muted:#706c63;--line:#d9d1c4;--accent:#793d43;--accent-dark:#552a30;--soft:#eee5dc;--olive:#62664b;--serif:Georgia,"Times New Roman",serif;--sans:Arial,Helvetica,sans-serif}
+html[data-theme="dark"]{color-scheme:dark;--paper:#171916;--surface:#20231f;--ink:#ece8df;--muted:#aaa69b;--line:#41443c;--accent:#d18a83;--accent-dark:#e2a39a;--soft:#302d28;--olive:#b2b68c}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 var(--sans);transition:background-color .2s,color .2s}
-.theme-toggle{float:right;display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:3px;background:transparent;color:var(--ink);padding:8px 12px;font:700 11px var(--sans);letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
-.theme-toggle:hover{background:var(--soft)}
-.theme-toggle .toggle-icon{font-size:15px;line-height:1}
-a{color:var(--accent-dark);text-decoration-thickness:1px;text-underline-offset:3px}
-a:hover{color:var(--accent);text-decoration-thickness:2px}
-a:focus-visible,button:focus-visible{outline:3px solid var(--olive);outline-offset:3px}
-.masthead{border-bottom:1px solid var(--line);background:var(--surface)}
-.masthead-inner,main,.footer-inner{width:min(1080px,calc(100% - 44px));margin-inline:auto}
-.masthead-inner{padding:24px 0 34px}
-.kicker,.section-kicker{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--accent)}
-.site-name{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:42px;min-height:28px;padding-right:140px}
-h1,h2,h3,p{margin-top:0}
-h1,h2,.feature-number,.rank-number{font-family:var(--serif);font-weight:400}
-h1{font-size:clamp(38px,6.8vw,70px);line-height:1.02;letter-spacing:-.045em;max-width:800px;margin:12px 0 18px}
-.intro{max-width:720px;font-size:18px;line-height:1.55;color:#514e47;margin:0}
-.hero-meta{display:flex;gap:24px;flex-wrap:wrap;margin-top:28px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
-.hero-meta strong{color:var(--ink);font-weight:700}
-main{padding:30px 0 72px}
-.notice{border-left:3px solid var(--accent);padding:12px 16px;background:#eee7dd;color:#514b43;font-size:13px;margin-bottom:34px}\nhtml[data-theme="dark"] .notice,html[data-theme="dark"] .method{background:#292c26;color:#d0cabe}
-.notice strong{color:var(--ink)}
-.overview{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line);margin:0 0 48px}
-.metric{padding:16px 18px 18px 0}
-.metric+.metric{border-left:1px solid var(--line);padding-left:22px}
-.metric strong{display:block;font:34px/1 var(--serif);color:var(--accent-dark);margin-bottom:7px}
-.metric span{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;border-bottom:1px solid var(--ink);padding-bottom:12px;margin:0 0 10px}
-h2{font-size:34px;line-height:1.1;letter-spacing:-.025em;margin:5px 0 0}
-.section-note{max-width:340px;color:var(--muted);font-size:12px;text-align:right;margin:0}
-.lead-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-bottom:1px solid var(--line)}
-.lead-topic{padding:22px 22px 24px 0;min-width:0}
-.lead-topic+.lead-topic{border-left:1px solid var(--line);padding-left:22px}
-.lead-topic h3{font:24px/1.12 var(--serif);margin:10px 0 12px}
-.feature-number{font-size:44px;line-height:1;color:var(--accent)}
-.priority{display:inline-block;font-size:10px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--accent-dark);border-bottom:1px solid var(--accent);padding-bottom:3px}
-.topic-copy{font-size:13px;color:#4e4b45;margin:0 0 10px}\nhtml[data-theme="dark"] .topic-copy,html[data-theme="dark"] .intro{color:#c8c2b7}
-.topic-why{font-size:12px;color:var(--muted);margin:0}
-.topic-list{margin:18px 0 46px;border-top:1px solid var(--line)}
-.topic-row{display:grid;grid-template-columns:54px minmax(0,1fr) minmax(170px,.55fr);gap:18px;padding:18px 0;border-bottom:1px solid var(--line);align-items:start}
-.rank-number{font-size:30px;line-height:1;color:var(--accent)}
-.topic-row h3{font:21px/1.15 var(--serif);margin:0 0 7px}
-.topic-row .topic-copy{margin:0}
-.topic-row .topic-why{border-left:2px solid var(--line);padding-left:13px}
-.low-frequency{color:var(--olive)}
-.table-wrap{overflow-x:auto;border-block:1px solid var(--line);background:var(--surface)}
-table{width:100%;border-collapse:collapse;min-width:620px;font-size:13px}
-th,td{text-align:left;padding:14px 16px;vertical-align:top;border-bottom:1px solid var(--line)}
-th{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-dark);background:#eee8df}\nhtml[data-theme="dark"] th{background:#30332d}\nhtml[data-theme="dark"] .notice strong{color:var(--ink)}
-tbody tr:last-child td{border-bottom:0}
-td:first-child{font-family:var(--serif);font-size:20px;white-space:nowrap;color:var(--accent-dark)}
-.guidance{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin:44px 0}
-.guidance h2{font-size:28px;margin-bottom:12px}
-.guidance ol{padding-left:20px;margin:0}
-.guidance li{padding:0 0 9px 4px;font-size:14px}
-.sources{border-top:1px solid var(--ink);padding-top:18px}
-.sources h2{font-size:28px;margin-bottom:14px}
-.source-list{display:grid;grid-template-columns:1fr 1fr;gap:12px 32px;padding:0;list-style:none}
-.source-list li{font-size:12px;color:var(--muted);padding-top:10px;border-top:1px solid var(--line)}
-.source-list a{font-size:13px;font-weight:700}
-.method{margin-top:22px;padding:14px 16px;background:#eee7dd;color:#625c52;font-size:12px}\nhtml[data-theme="dark"] .method{color:#d0cabe}\nhtml[data-theme="dark"] .topic-row .topic-why{border-color:var(--line)}
-footer{border-top:1px solid var(--line);color:var(--muted);font-size:11px}
-.footer-inner{padding:18px 0 28px;display:flex;justify-content:space-between;gap:20px}
-@media(max-width:760px){
- .lead-grid{grid-template-columns:1fr}
- .lead-topic{padding:18px 0;border-bottom:1px solid var(--line)}
- .lead-topic+.lead-topic{border-left:0;padding-left:0}
- .lead-topic:last-child{border-bottom:0}
- .topic-row{grid-template-columns:40px minmax(0,1fr);gap:12px}
- .topic-row .topic-why{grid-column:2;border-left:0;border-top:1px solid var(--line);padding:9px 0 0}
- .guidance{grid-template-columns:1fr;gap:24px}
- .source-list{grid-template-columns:1fr}
-}
-@media(max-width:520px){
- .masthead-inner,main,.footer-inner{width:min(100% - 32px,1080px)}
- .site-name{margin-bottom:30px}
- .intro{font-size:16px}
- .overview{grid-template-columns:1fr}
- .metric,.metric+.metric{padding:12px 0;border-left:0}
- .metric+.metric{border-top:1px solid var(--line)}
- .metric strong{font-size:29px}
- .section-head{display:block}
- .section-note{text-align:left;margin-top:9px}
- h2{font-size:29px}
- .footer-inner{display:block}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
-@media print{
- body{background:#fff;font-size:11pt}
- .masthead{background:#fff}
- .masthead-inner,main,.footer-inner{width:100%}
- .masthead-inner{padding:12px 0}
- .site-name{margin-bottom:18px}
- main{padding:16px 0}
- .notice,.method{background:#fff;border:1px solid #aaa}
- .lead-topic,.topic-row,.metric,.table-wrap{break-inside:avoid}
- a{color:#111}
- .footer-inner{padding:12px 0}
-}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--sans)}
+a{color:var(--accent-dark)}
+button,input{font:inherit}
+:focus-visible{outline:3px solid var(--olive);outline-offset:3px}
+header{background:var(--surface);border-bottom:1px solid var(--line)}
+.header-inner,main,footer{width:min(850px,calc(100% - 36px));margin:auto}
+.header-inner{padding:22px 0 28px}
+.topline{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:28px}
+.site-name,.eyebrow{font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--muted)}
+.theme-toggle{border:1px solid var(--line);background:transparent;color:var(--ink);padding:7px 11px;cursor:pointer;font-size:12px}
+h1,h2{font-family:var(--serif);font-weight:400}
+h1{font-size:clamp(36px,7vw,58px);line-height:1.02;letter-spacing:-.035em;margin:8px 0 10px}
+.intro{margin:0;color:var(--muted);font-size:15px}
+main{padding:30px 0 56px}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:14px}
+h2{font-size:29px;margin:4px 0 0}
+.count{font-size:12px;color:var(--muted)}
+.search{width:100%;padding:12px 14px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:2px;margin-bottom:14px}
+.search::placeholder{color:var(--muted)}
+.topic-list{border-top:1px solid var(--line)}
+.topic{display:grid;grid-template-columns:42px minmax(0,1fr) auto;align-items:center;gap:13px;padding:13px 4px;border-bottom:1px solid var(--line)}
+.number{font:25px/1 var(--serif);color:var(--accent)}
+.topic h3{font:19px/1.2 var(--serif);margin:0}
+.topic small{display:block;color:var(--muted);font-size:11px;margin-top:3px}
+.tag{font-size:10px;letter-spacing:.07em;text-transform:uppercase;color:var(--accent-dark);border:1px solid var(--line);padding:4px 7px;white-space:nowrap}
+.tag.standard{color:var(--muted)}
+.empty{display:none;padding:24px 4px;color:var(--muted);font-size:14px}
+.note{margin-top:22px;padding:12px 14px;background:var(--soft);color:var(--muted);font-size:12px}
+footer{border-top:1px solid var(--line);padding:15px 0 24px;color:var(--muted);font-size:11px}
+@media(max-width:520px){.topic{grid-template-columns:32px minmax(0,1fr);gap:10px}.number{font-size:22px}.topic h3{font-size:17px}.tag{grid-column:2;justify-self:start;margin-top:-5px}.section-head{align-items:center}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+@media print{body{background:white;color:black}.theme-toggle,.search{display:none}.topic{break-inside:avoid}.note{border:1px solid #aaa;background:white}}
 </style>
 </head>
 <body>
-<header class="masthead">
-  <div class="masthead-inner">
-    <div class="site-name">GCSE History / Edexcel / Option B1</div>
-    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><span class="toggle-icon" aria-hidden="true">☾</span><span class="toggle-label">Dark mode</span></button>
-    <div class="kicker">Revision priorities · c1060–88</div>
-    <h1>Anglo-Saxon<br>and Norman England</h1>
-    <p class="intro">A past-paper-informed guide to where to focus your revision — with particular attention to the 12- and 16-mark questions.</p>
-    <div class="hero-meta"><span><strong>Course</strong> Edexcel GCSE History</span><span><strong>Period</strong> c1060–88</span><span><strong>Purpose</strong> Revision planning, not prediction</span></div>
+<header>
+  <div class="header-inner">
+    <div class="topline"><span class="site-name">Edexcel GCSE History · Option B1</span><button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false">☾ Dark mode</button></div>
+    <div class="eyebrow">c1060–88 · Quick reference</div>
+    <h1>Anglo-Saxon &amp;<br>Norman England</h1>
+    <p class="intro">A simple index to help you find a topic. Use your class notes and the specification to revise it.</p>
   </div>
 </header>
 <main>
-  <aside class="notice"><strong>Before using the ranking:</strong> This is a small historical sample, not an official Edexcel forecast. It uses June 2019 and June 2022–2025 papers. Edexcel does not publish a topic rotation; every specification point can be examined again.</aside>
-
-  <section class="overview" aria-label="Sample overview">
-    <div class="metric"><strong>5</strong><span>Exam sessions sampled</span></div>
-    <div class="metric"><strong>10</strong><span>16-mark question slots reviewed</span></div>
-    <div class="metric"><strong>12</strong><span>Specification subtopics ranked</span></div>
-  </section>
-
-  <section aria-labelledby="ranking-title">
-    <div class="section-head">
-      <div><div class="section-kicker">01 / Where to begin</div><h2 id="ranking-title">Priority ranking</h2></div>
-      <p class="section-note">Higher-tariff appearances are weighted most heavily. One question can overlap several specification areas.</p>
-    </div>
-
-    <div class="lead-grid">
-      <article class="lead-topic">
-        <div class="feature-number">01</div><span class="priority">Very high priority</span>
-        <h3>Norman government</h3>
-        <p class="topic-copy"><strong>Past-paper links:</strong> Domesday Book and raising money (2019, 2025); forest and royal income (2023); comparison of Norman and Anglo-Saxon government (2022).</p>
-        <p class="topic-why">The strongest repeat pattern in this sample. Evaluate why government measures were introduced and how effectively they worked.</p>
-      </article>
-      <article class="lead-topic">
-        <div class="feature-number">02</div><span class="priority">Very high priority</span>
-        <h3>Establishing control</h3>
-        <p class="topic-copy"><strong>Past-paper links:</strong> Rewarding followers and control (2022); William’s actions and the failure of rebellions (2025). Castles featured in short questions (2019, 2024, 2025) and a 12-mark question (2024).</p>
-        <p class="topic-why">Connect castles, land, loyalty, earls and the consolidation of Norman rule.</p>
-      </article>
-      <article class="lead-topic">
-        <div class="feature-number">03</div><span class="priority">High priority</span>
-        <h3>The rival claimants for the throne</h3>
-        <p class="topic-copy"><strong>Past-paper links:</strong> Edgar the Aethling’s claim (2024); succession crisis after Edward’s death (2019, 12 marks).</p>
-        <p class="topic-why">Know the strengths and weaknesses of each claim, their supporters and how events shaped the succession.</p>
-      </article>
-    </div>
-
-    <div class="topic-list">
-      <article class="topic-row">
-        <div class="rank-number">04</div><div><h3>Norman invasion</h3><p class="topic-copy"><strong>Past-paper links:</strong> Harold’s leadership at Hastings (2023, 16 marks); why William won at Hastings (2025, 12 marks).</p></div><p class="topic-why">Prepare balanced explanations of William’s advantages and Harold’s difficulties, including leadership, troops and tactics.</p>
-      </article>
-      <article class="topic-row">
-        <div class="rank-number">05</div><div><h3>Anglo-Saxon resistance, 1068–71</h3><p class="topic-copy"><strong>Past-paper link:</strong> Failure of rebellions against Norman rule (2025, 16 marks).</p></div><p class="topic-why">Revise rebellions, causes, support, outcomes and reasons resistance failed. Distinguish this period from later revolts.</p>
-      </article>
-      <article class="topic-row">
-        <div class="rank-number">06</div><div><h3>William I and the succession</h3><p class="topic-copy"><strong>Past-paper link:</strong> William’s relationship with Robert and Robert’s revolt (2024, 16 marks).</p></div><p class="topic-why">Understand Robert’s ambitions, family tensions, the revolt in Normandy and the succession after William’s death.</p>
-      </article>
-      <article class="topic-row">
-        <div class="rank-number">07</div><div><h3>Revolt of the Earls, 1075</h3><p class="topic-copy"><strong>Past-paper link:</strong> Danish involvement and the failure of the Revolt of the Earls (2019, 16 marks).</p></div><p class="topic-why">Know causes, participants, Danish involvement, reasons for failure and consequences.</p>
-      </article>
-      <article class="topic-row">
-        <div class="rank-number">08</div><div><h3>The legacy of resistance to 1087</h3><p class="topic-copy"><strong>Past-paper link:</strong> Reasons for the Harrying of the North (2023, 12 marks). Its impact and changes in landownership are also important specification content.</p></div><p class="topic-why">Revise immediate and longer-term effects, not just why the Harrying happened.</p>
-      </article>
-      <article class="topic-row">
-        <div class="rank-number">09</div><div><h3>The last years of Edward the Confessor and the succession crisis</h3><p class="topic-copy"><strong>Past-paper links:</strong> Succession crisis after Edward’s death (2019, 12 marks); Edgar’s claim in 2024 overlaps with this context.</p></div><p class="topic-why">Understand the political situation before Edward’s death and why the succession was disputed.</p>
-      </article>
-      <article class="topic-row">
-        <div class="rank-number">10</div><div><h3>Anglo-Saxon government, economy and society</h3><p class="topic-copy"><strong>Past-paper links:</strong> Anglo-Saxon government as a feature question (2024); comparison with Norman government (2022, 16 marks).</p></div><p class="topic-why">Learn the roles of the king, earls, Witan, shires and the economy; explain continuity and change.</p>
-      </article>
-      <article class="topic-row">
-        <div class="rank-number low-frequency">11</div><div><h3>The feudal system and the Church</h3><p class="topic-copy"><strong>Past-paper link:</strong> Feudal system as a feature question (2025). The specification also includes Stigand, Lanfranc and Normanisation.</p></div><p class="topic-why">Lower frequency in this sample does not mean low importance. Cover the Church content rather than skipping it.</p>
-      </article>
-      <article class="topic-row">
-        <div class="rank-number low-frequency">12</div><div><h3>The Norman aristocracy</h3><p class="topic-copy"><strong>Past-paper links:</strong> Norman aristocracy as a feature question (2022); Bishop Odo as a feature question (2023).</p></div><p class="topic-why">Know aristocratic culture and language, and Odo’s career and significance.</p>
-      </article>
-    </div>
-  </section>
-
-  <section aria-labelledby="record-title">
-    <div class="section-head"><div><div class="section-kicker">02 / Evidence</div><h2 id="record-title">Higher-mark question record</h2></div><p class="section-note">The 12- and 16-mark items identified in the sampled papers.</p></div>
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th scope="col">Year</th><th scope="col">12-mark question</th><th scope="col">16-mark question choices</th></tr></thead>
-        <tbody>
-          <tr><td>2019</td><td>Succession crisis after Edward’s death</td><td>Revolt of the Earls and Danish involvement; Domesday Book and raising money</td></tr>
-          <tr><td>2022</td><td>Uprising against Tostig (1065)</td><td>Rewarding loyalty and control; Norman and Anglo-Saxon government</td></tr>
-          <tr><td>2023</td><td>Reasons for the Harrying of the North</td><td>Harold’s leadership at Hastings; the forest and William’s income</td></tr>
-          <tr><td>2024</td><td>Why the Normans built castles</td><td>Edgar the Aethling’s claim; William I’s relationship with Robert</td></tr>
-          <tr><td>2025</td><td>Why William won the Battle of Hastings</td><td>William’s actions and failed rebellions; Domesday Book and raising money</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="guidance" aria-label="Revision guidance">
-    <div><div class="section-kicker">03 / A sensible order</div><h2>How to use the ranking</h2>
-      <ol>
-        <li><strong>First:</strong> Secure ranks 1–5 because they have the strongest observed links to 16-mark questions.</li>
-        <li><strong>Next:</strong> Prepare ranks 6–10, including causes, consequences and change over time.</li>
-        <li><strong>Then:</strong> Cover ranks 11–12 fully. Do not skip them because their observed question count is lower.</li>
-        <li><strong>Practise:</strong> For each subtopic, prepare explanations and balanced judgements where appropriate.</li>
-      </ol>
-    </div>
-    <div><div class="section-kicker">04 / Check the evidence</div><h2>Sources and method</h2>
-      <ul class="source-list">
-        <li><a href="https://qualifications.pearson.com/content/dam/pdf/GCSE/History/2016/specification-and-sample-assessments/gcse-9-1-history-specification-issue-5.pdf" target="_blank" rel="noopener noreferrer">Pearson Edexcel GCSE History specification</a><br>Official examinable content.</li>
-        <li><a href="https://www.numtrix.co.uk/guides/gcse-history-edexcel-anglo-saxon-and-norman-england-c1060-88" target="_blank" rel="noopener noreferrer">Numtrix past-paper breakdown</a><br>Topic summary for June 2019 and June 2022–2025.</li>
-        <li><a href="https://questionvault.co.uk/past-paper-questions/edexcel-gcse-history/option-b1-anglo-saxon-and-norman-england-c1060-88/" target="_blank" rel="noopener noreferrer">QuestionVault B1 question list</a><br>Question examples and paper references.</li>
-        <li><a href="https://qualifications.pearson.com/content/dam/pdf/GCSE/History/2016/Exam-materials/1hi0-b1-que-20240605.pdf" target="_blank" rel="noopener noreferrer">Pearson June 2024 B1 paper</a><br>Official paper example.</li>
-        <li><a href="https://files.revisely.com/documents/papers/gcse/history/edexcel/717823-june-2025-qp-option-b1.pdf" target="_blank" rel="noopener noreferrer">June 2025 B1 paper</a><br>Paper example.</li>
-      </ul>
-    </div>
-  </section>
-  <p class="method"><strong>Method note:</strong> This order is a practical revision-priority judgement, not a statistically reliable forecast. The sample is small; questions can combine several specification points, and the 16-mark section offers a choice. Any topic may return in any year.</p>
+  <div class="section-head"><div><div class="eyebrow">Topic directory</div><h2>Find a topic</h2></div><span class="count" id="count">12 topics</span></div>
+  <label class="eyebrow" for="topicSearch">Search topics</label>
+  <input class="search" id="topicSearch" type="search" placeholder="e.g. castles, resistance, government…" autocomplete="off">
+  <div class="topic-list" id="topicList">
+    <article class="topic" data-search="norman government domesday book forest royal income">
+      <span class="number">01</span><div><h3>Norman government</h3><small>Domesday Book · royal income · forests</small></div><span class="tag">Top priority</span>
+    </article>
+    <article class="topic" data-search="establishing control castles land loyalty earls">
+      <span class="number">02</span><div><h3>Establishing control</h3><small>Castles · land · loyalty</small></div><span class="tag">Top priority</span>
+    </article>
+    <article class="topic" data-search="rival claimants throne succession edward harold william edgar">
+      <span class="number">03</span><div><h3>The rival claimants for the throne</h3><small>Claims · supporters · succession</small></div><span class="tag">High priority</span>
+    </article>
+    <article class="topic" data-search="norman invasion battle hastings harold william">
+      <span class="number">04</span><div><h3>Norman invasion</h3><small>Harold · William · Battle of Hastings</small></div><span class="tag">High priority</span>
+    </article>
+    <article class="topic" data-search="anglo saxon resistance rebellions 1068 1071 harrying north">
+      <span class="number">05</span><div><h3>Anglo-Saxon resistance, 1068–71</h3><small>Rebellions · causes · failure</small></div><span class="tag">High priority</span>
+    </article>
+    <article class="topic" data-search="william first succession robert revolt normandy">
+      <span class="number">06</span><div><h3>William I and the succession</h3><small>Robert · revolt in Normandy</small></div><span class="tag standard">Also revise</span>
+    </article>
+    <article class="topic" data-search="revolt earls 1075 danish involvement">
+      <span class="number">07</span><div><h3>Revolt of the Earls, 1075</h3><small>Causes · participants · failure</small></div><span class="tag standard">Also revise</span>
+    </article>
+    <article class="topic" data-search="legacy resistance 1087 harrying north landownership">
+      <span class="number">08</span><div><h3>Legacy of resistance to 1087</h3><small>Harrying of the North · impact</small></div><span class="tag standard">Also revise</span>
+    </article>
+    <article class="topic" data-search="edward confessor last years succession crisis">
+      <span class="number">09</span><div><h3>Edward the Confessor and the succession crisis</h3><small>England before 1066 · disputed succession</small></div><span class="tag standard">Also revise</span>
+    </article>
+    <article class="topic" data-search="anglo saxon government economy society witan shires">
+      <span class="number">10</span><div><h3>Anglo-Saxon government, economy and society</h3><small>Kings · earls · Witan · shires</small></div><span class="tag standard">Also revise</span>
+    </article>
+    <article class="topic" data-search="feudal system church stigand lanfranc normanisation">
+      <span class="number">11</span><div><h3>The feudal system and the Church</h3><small>Feudalism · Stigand · Lanfranc</small></div><span class="tag standard">Also revise</span>
+    </article>
+    <article class="topic" data-search="norman aristocracy bishop odo culture language">
+      <span class="number">12</span><div><h3>The Norman aristocracy</h3><small>Aristocratic culture · Bishop Odo</small></div><span class="tag standard">Also revise</span>
+    </article>
+  </div>
+  <p class="empty" id="empty">No matching topics. Try a different search.</p>
+  <aside class="note">Priority labels are only a guide based on a small past-paper sample. They are not predictions — revise every topic.</aside>
 </main>
-<footer><div class="footer-inner"><span>Edexcel GCSE History · Option B1</span><span>Use the specification as the complete checklist.</span></div></footer>
+<footer>Edexcel GCSE History · Anglo-Saxon and Norman England · c1060–88</footer>
 <script>
 (() => {
   const root = document.documentElement;
-  const button = document.getElementById('themeToggle');
-  const icon = button.querySelector('.toggle-icon');
-  const label = button.querySelector('.toggle-label');
-  const metaTheme = document.querySelector('meta[name="theme-color"]');
+  const toggle = document.getElementById('themeToggle');
+  const search = document.getElementById('topicSearch');
+  const rows = [...document.querySelectorAll('.topic')];
+  const count = document.getElementById('count');
+  const empty = document.getElementById('empty');
   let saved = null;
   try { saved = localStorage.getItem('history-theme'); } catch (_) {}
-  const initial = saved || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-
-  function applyTheme(theme) {
-    const dark = theme === 'dark';
+  function setTheme(theme) {
     root.dataset.theme = theme;
-    button.setAttribute('aria-pressed', String(dark));
-    button.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
-    icon.textContent = dark ? '☀' : '☾';
-    label.textContent = dark ? 'Light mode' : 'Dark mode';
-    metaTheme.setAttribute('content', dark ? '#171916' : '#f4f0e8');
+    const dark = theme === 'dark';
+    toggle.textContent = dark ? '☀ Light mode' : '☾ Dark mode';
+    toggle.setAttribute('aria-pressed', String(dark));
+    document.querySelector('meta[name="theme-color"]').content = dark ? '#171916' : '#f4f0e8';
   }
-
-  applyTheme(initial);
-  button.addEventListener('click', () => {
+  setTheme(saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+  toggle.addEventListener('click', () => {
     const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
-    applyTheme(next);
+    setTheme(next);
     try { localStorage.setItem('history-theme', next); } catch (_) {}
+  });
+  search.addEventListener('input', () => {
+    const query = search.value.trim().toLowerCase();
+    let visible = 0;
+    rows.forEach(row => {
+      const match = (row.textContent + ' ' + row.dataset.search).toLowerCase().includes(query);
+      row.hidden = !match;
+      if (match) visible++;
+    });
+    count.textContent = visible + (visible === 1 ? ' topic' : ' topics');
+    empty.style.display = visible ? 'none' : 'block';
   });
 })();
 </script>
